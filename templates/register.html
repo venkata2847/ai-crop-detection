@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🌱 AI Crop Register</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            background: url("{{ url_for('static', filename='images/bjp_bg.jpg') }}") no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .register-box {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+            width: 380px;
+            text-align: center;
+        }
+
+        .register-box h1 {
+            margin-bottom: 30px;
+            color: #2e7d32;
+            font-size: 32px;
+        }
+
+        .register-box input[type="text"],
+        .register-box input[type="password"] {
+            width: 90%;
+            padding: 12px;
+            margin: 12px 0;
+            border-radius: 6px;
+            border: 1px solid #2e7d32;
+        }
+
+        .register-box button {
+            width: 95%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .register-box button:hover {
+            background: #1b5e20;
+        }
+
+        .register-box a {
+            display: block;
+            margin-top: 15px;
+            color: #2e7d32;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .register-box a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="register-box">
+        <h1>🌱 AI Crop Register</h1>
+        <form method="POST">
+            <input type="text" name="username" placeholder="Username" required><br>
+            <input type="password" name="password" placeholder="Password" required><br>
+            <button type="submit">Register</button>
+        </form>
+        <a href="/">Already have an account? Login</a>
+    </div>
+</body>
+</html>

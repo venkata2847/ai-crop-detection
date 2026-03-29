@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Ignore uploads & data
+static/uploads/
+dataset/
+model/
+users.db
+
+# ML files
+*.h5
+*.pt
+*.pkl

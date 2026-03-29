@@ -1,0 +1,26 @@
+# 🌱 AI Crop Health Detection
+
+An AI-powered web application that detects crop health by analyzing uploaded images. The system classifies crops as healthy, diseased, or nutrient-deficient and provides confidence scores.
+
+##  Features
+- Upload crop images through a user-friendly interface
+- AI-based prediction of crop health
+- Displays result with confidence percentage
+- Modern responsive UI with glassmorphism design
+
+##  Technologies Used
+- Python (Flask)
+- HTML5, CSS3
+- Machine Learning / Deep Learning Model
+
+## 📷 How It Works
+1. User uploads a crop image
+2. Image is processed by the trained model
+3. Prediction result is displayed with confidence score
+
+## Output
+- Healthy 🌱
+- Diseased 
+- Nutrient Deficiency 
+
+##  Project Structure

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>History</title>
+<style>
+body {font-family:Arial; background:#0f172a; color:white;}
+table {width:100%; border-collapse:collapse;}
+td,th {border:1px solid white; padding:10px;}
+img {width:100px;}
+</style>
+</head>
+
+<body>
+
+<h1>📊 Scan History</h1>
+
+<table>
+<tr>
+<th>Image</th>
+<th>Prediction</th>
+<th>Confidence</th>
+<th>Time</th>
+</tr>
+
+{% for row in data %}
+<tr>
+<td><img src="{{ row[4] }}"></td>
+<td>{{ row[2] }}</td>
+<td>{{ (row[3]*100)|round(2) }}%</td>
+<td>{{ row[5] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/dashboard">⬅ Back</a>
+
+</body>
+</html>
